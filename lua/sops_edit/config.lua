@@ -35,8 +35,8 @@ function M.get_autocommand_pattern()
 	local patterns = {}
 	for _, lua_pattern in ipairs(M.options.sops_patterns) do
 		if lua_pattern == "%.sops%.ya?ml$" then
-			table.insert(patterns, "*.sops.yaml")
-			table.insert(patterns, "*.sops.yml")
+			table.insert(patterns, "?*.sops.yaml")
+			table.insert(patterns, "?*.sops.yml")
 		elseif lua_pattern == "%.sops%.json$" then
 			table.insert(patterns, "*.sops.json")
 		elseif lua_pattern == "%.sops%.env$" then
